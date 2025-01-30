@@ -6,4 +6,5 @@ Some useful Markdown tools:
 * For more tips, reference this more [extensive markdown cheatsheet](https://www.markdownguide.org/cheat-sheet/).
 
 # Using LaTeX notation
-* When you want to write in "math mode," enclose your text with two dollar-signs on each side \$$
+* When you want to write in "math mode," enclose your text with two dollar-signs on each side, like this:  \$$ TEXT HERE \$$
+* Greek letters are written like this: \alpha
