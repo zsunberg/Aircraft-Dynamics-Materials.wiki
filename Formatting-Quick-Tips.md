@@ -8,3 +8,5 @@ Some useful Markdown tools:
 # Using LaTeX notation
 * When you want to write in "math mode," enclose your text with two dollar-signs on each side, like this:  \$$ TEXT HERE \$$
 * Greek letters are written using a backslash and their English name. For example, \alpha formats to $$\alpha$$
+* Subscripts and superscripts are written using an underscore _ and carrot ^ respectively. 
+* For more tips, refer to this more [extensive LaTeX cheatsheet] (https://quickref.me/latex.html)
