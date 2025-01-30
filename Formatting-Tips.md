@@ -7,4 +7,4 @@ Some useful Markdown tools:
 
 # Using LaTeX notation
 * When you want to write in "math mode," enclose your text with two dollar-signs on each side, like this:  \$$ TEXT HERE \$$
-* Greek letters are written like this: \alpha
+* Greek letters are written using a backslash and their English name. For example, \alpha formats to $$\alpha$$
