@@ -11,8 +11,7 @@ $$\beta$$: sideslip angle; the angle between the stability frame and the wind fr
 # Orientation
 $$\phi$$ (insert definition)\
 $$\theta$$(insert definition)\
-$$\psi$$(insert definition)\
-
+$$\psi$$(insert definition)
 
 # Kinematics
 
