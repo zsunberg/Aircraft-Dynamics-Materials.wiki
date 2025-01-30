@@ -8,4 +8,4 @@ This wiki is intended to be a comprehensive list of all vocabulary terms and the
 Freely add and edit as many terms as you'd like. Out of respect for your classmates, keep in mind:
 * Your peers will be reading and learning from what you write, so do your best to make accurate contributions.
 * If you see something that is incorrect, respectfully correct it or reach out to course staff if you're unsure (main point of contact is Shaya (shaya.naimi@colorado.edu).
-* Try to keep your contributions concise and limited to terms & definitions.
+* This page is written in Markdown format and includes LaTeX notation. For formatting help, see the formatting page.
