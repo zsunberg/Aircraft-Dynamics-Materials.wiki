@@ -6,7 +6,7 @@ $$\delta_a$$: aileron deflection, where positive values indicate right aileron p
 $$\delta_e$$: elevator deflection, where positive values indicate that the elevator is pointed down\
 $$\delta_r$$: rudder deflection, where positive values indicate that the rudder is pointed to the positive y-side of the a/c\
 $$\alpha$$: angle of attack; the vertical angle between the nose of the aircraft and the direction of relative wind\
-$$\beta$$: sideslip angle; the angle between the stability frame and the wind frame\
+$$\beta$$: sideslip angle; the lateral angle between the nose of the aircraft and direction of relative wind
 
 # Orientation
 $$\phi$$ (insert definition)\
